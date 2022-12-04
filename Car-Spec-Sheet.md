@@ -1,5 +1,3 @@
-# Car Spec Sheet
-
 Car Spec Sheet is a ScriptableObject for describing the properties of a car and can be used as a data source for creating a new car preset for a VRChat world.
 
 ## Properties
@@ -13,6 +11,8 @@ Car Spec Sheet is a ScriptableObject for describing the properties of a car and 
 | Year | Production year of the car |
 | Weight | Default operational weight of the car |
 | Top speed | Top speed of the car in km/h |
+| Idle RPM | Idle RPM of the engine |
+| Max RPM | Max RPM of the engine |
 | Max Engine Torque | Maximum torque of the engine in Nm |
 | Engine Torque Curve | Normalized torque curve of the engine _(T0 = 0 RPM, T1 = Max RPM)_ |
 | Gear Count | Number of forward gears |
