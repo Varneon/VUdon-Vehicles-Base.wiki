@@ -1,5 +1,7 @@
 Car Spec Sheet is a ScriptableObject for describing the properties of a car and can be used as a data source for creating a new car preset for a VRChat world.
 
+> ### :information_source: VUdon Vehicles framework uses metric system
+
 ## Properties
 
 | Name | Description |
